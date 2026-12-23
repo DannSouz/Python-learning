@@ -64,8 +64,6 @@ python Mundo-1-Fundamentos/exercicio-01-saudacao.py
 
 ˚₊‧꒰ა 🎀 ໒꒱ ‧₊˚
 
-💗 praticando • aprendendo • evoluindo 💗
-
 🌷 por [Danna Souza](https://github.com/DannSouz) 🌷
 
 ⋆｡‧˚ʚ♡ɞ˚‧｡⋆
